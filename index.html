@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CIO Mag — Correspondent & Sponsored Content Lead | Case Page</title>
+  <meta name="description" content="Portfolio — Double mission chez CIO Mag : correspondant Maghreb et gestion/coordination de campagnes de sponsoring de contenu (B2B tech).">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      /* Palette claire, premium */
+      --bg:#ffffff; --surface:#f7f9fc; --card:#ffffff; --text:#0b1220; --muted:#5b6476;
+      --line:#e6eaf1; --accent:#2d6cdf; --accent-2:#7c3aed; --ok:#16a34a; --warn:#f59e0b;
+      --radius:18px; --radius-sm:12px; --shadow:0 10px 30px rgba(15,30,60,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; background:var(--bg); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.55}
+    a{color:var(--accent); text-decoration:none}
+    img{max-width:100%; height:auto; display:block}
+    .container{max-width:1180px; margin:0 auto; padding:0 20px}
+    /* Topbar */
+    .nav{position:sticky; top:0; z-index:50; background:rgba(255,255,255,.8); backdrop-filter:saturate(160%) blur(10px); border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px; color:#111827}
+    .brand-badge{width:36px; height:36px; border-radius:12px; background:linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow:0 8px 24px rgba(45,108,223,.25)}
+    .nav-links{display:flex; gap:18px}
+    .nav-links a{color:#111827; opacity:.8; font-weight:600}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 18px; background:linear-gradient(135deg, var(--accent), #4f46e5); border-radius:14px; color:#fff; font-weight:700; box-shadow:0 12px 30px rgba(45,108,223,.28)}
+    .btn-outline{background:transparent; border:1px solid var(--line); color:#111827; box-shadow:none}
+    /* Hero */
+    .hero{padding:72px 0 36px; background:
+      radial-gradient(1400px 600px at 50% -10%, #eef3ff 0%, transparent 60%),
+      linear-gradient(180deg, #fff, #fff)}
+    .hero-grid{display:grid; grid-template-columns:1.3fr .9fr; gap:28px}
+    .chip{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:#eef2fb; border:1px solid var(--line); color:#384152; font-size:12px}
+    .chip .dot{width:8px; height:8px; border-radius:999px; background:linear-gradient(135deg, var(--accent), #22d3ee)}
+    .h1{font-size:38px; line-height:1.1; margin:14px 0 12px; letter-spacing:.1px; color:#0b1220}
+    .lead{color:var(--muted); font-size:16px; max-width:62ch}
+    .hero-card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow)}
+    .banner{aspect-ratio:16/9; border-radius:16px; background:#f0f4ff; border:1px dashed #c7d2fe; display:grid; place-items:center; color:#4f46e5; font-weight:600}
+    /* Sections */
+    .section{padding:56px 0}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+    .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:22px}
+    @media (max-width:980px){ .hero-grid, .grid-2, .grid-3, .grid-4{grid-template-columns:1fr} .h1{font-size:30px}}
+    .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    .subtitle{font-weight:800; letter-spacing:.3px; margin:0 0 8px; color:#111827}
+    .muted{color:var(--muted)}
+    .list{display:grid; gap:10px; color:#374151; padding-left:0}
+    .list li{list-style:none; background:#f8fafc; border:1px solid var(--line); padding:12px 14px; border-radius:12px}
+    .kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+    @media (max-width:980px){ .kpis{grid-template-columns:repeat(2,1fr)}}
+    .kpi{background:#f8fafc; border:1px solid var(--line); border-radius:16px; padding:16px}
+    .kpi b{font-size:22px; display:block; color:#0b1220}
+    .badge{display:inline-flex; align-items:center; gap:8px; font-size:12px; background:#f3f4f6; padding:6px 10px; border-radius:999px; border:1px solid var(--line); color:#475569}
+    .pill{display:inline-flex; gap:8px; align-items:center; padding:10px 14px; border-radius:999px; border:1px solid var(--line); background:#fff; color:#334155}
+    .placeholder{background:#f3f6ff; border:1px dashed #c7d2fe; border-radius:16px; min-height:220px; display:grid; place-items:center; color:#4f46e5; text-align:center; padding:12px}
+    .row{display:flex; gap:10px; flex-wrap:wrap}
+    .logos{display:grid; grid-template-columns:repeat(6,1fr); gap:12px}
+    @media (max-width:980px){ .logos{grid-template-columns:repeat(3,1fr)}}
+    .logo{background:#f8fafc; border:1px solid var(--line); border-radius:14px; height:58px; display:grid; place-items:center; color:#64748b}
+    .quote{background:linear-gradient(180deg, #f7f9ff, #ffffff); border:1px solid var(--line); border-radius:18px; padding:20px}
+    .footer{padding:40px 0 70px; border-top:1px solid var(--line); color:#6b7280}
+    .scroll{scroll-margin-top:90px}
+    .fade-in{animation:fade .7s ease both; transform:translateY(8px); opacity:0}
+    @keyframes fade{to{transform:none;opacity:1}}
+    /* Mobile tweaks for spacing */
+    @media (max-width:520px){ .btn{width:100%; justify-content:center} .nav-links{display:none} }
+  </style>
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <span>CIO Mag — Experience</span>
+      </div>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#brief">Brief</a>
+        <a href="#roles">Missions</a>
+        <a href="#campaigns">Campagnes</a>
+        <a href="#results">Résultats</a>
+        <a class="btn btn-outline" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="fade-in" style="animation-delay:.05s">
+        <div class="chip"><span class="dot"></span> CIO Mag — Maghreb Region</div>
+        <h1 class="h1">Correspondent & Sponsored Content Lead <span style="background:linear-gradient(135deg, var(--accent), #9b8cf1); -webkit-background-clip:text; background-clip:text; color:transparent">for B2B Tech Audiences</span></h1>
+        <p class="lead">
+          Double mission au sein de <b>CIO Mag</b> : <b>Correspondant Maghreb</b> (reporting, interviews, dossiers) et <b>Gestion/Coordination de campagnes de sponsoring contenu</b> pour des acteurs IT (telco, fintech, cloud, intégrateurs). Focus : contenus utiles, crédibles et engageants pour décideurs.
+        </p>
+        <div class="row" style="margin-top:16px">
+          <span class="pill">Editorial & Field Reporting</span>
+          <span class="pill">Branded Content Ops</span>
+          <a href="#results" class="btn">Voir les résultats</a>
+        </div>
+      </div>
+      <div class="hero-card fade-in" style="animation-delay:.15s">
+        <div class="banner">Header visual — Replace with magazine cover / field reporting (16:9)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brief & Scope -->
+  <section id="brief" class="section scroll">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Brief & Périmètre</h3>
+        <p class="muted">
+          Construire une présence éditoriale forte sur la région Maghreb et opérer des mécaniques de <b>branded content</b> performantes, sans diluer l’exigence journalistique ni la valeur pour les décideurs IT.
+        </p>
+        <ul class="list" style="margin-top:12px">
+          <li>Couverture terrain : conférences, panels, lancements.</li>
+          <li>Interviews de dirigeants & experts — formats web & print.</li>
+          <li>Conception et pilotage de contenus sponsorisés multi-canaux.</li>
+        </ul>
+      </div>
+      <div class="card fade-in" style="animation-delay:.08s">
+        <h3 class="subtitle">Livrables clés</h3>
+        <div class="kpis" style="margin-top:6px">
+          <div class="kpi"><b>Reports</b><span class="muted">Event & market coverage</span></div>
+          <div class="kpi"><b>Interviews</b><span class="muted">C-level, experts</span></div>
+          <div class="kpi"><b>Brand Stories</b><span class="muted">Sponsoring editorials</span></div>
+          <div class="kpi"><b>Playbooks</b><span class="muted">Ops & governance</span></div>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <span class="badge">Maghreb</span>
+          <span class="badge">B2B Tech</span>
+          <span class="badge">Editorial + Paid Content</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section id="roles" class="section">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Mission 1 — Correspondant Maghreb</h3>
+        <ul class="list">
+          <li>Veille & pitch d’angles éditoriaux (énergie, fintech, cloud, IA, cybersécurité).</li>
+          <li>Interviews C-level & ministères (préparation, conduite, relecture).</li>
+          <li>Dossiers thématiques & synthèses post-événement.</li>
+          <li>Coordination avec la rédaction (calendrier, fact-checking, icono).</li>
+        </ul>
+        <div class="placeholder" style="margin-top:10px">Extraits — Replace with article thumbnails / links</div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h3 class="subtitle">Mission 2 — Sponsored Content (Lead)</h3>
+        <ul class="list">
+          <li>Scénarisation de contenus sponsorisés orientés valeur (use cases, ROI, conformité).</li>
+          <li>Coordination annonceurs/agences : objectifs, messages, validation, KPI.</li>
+          <li>Déclinaisons multi-formats (interview native, dossier expert, vidéo court format).</li>
+          <li>Trafic & analytics (UTM, conversions, report hebdo).</li>
+        </ul>
+        <div class="two-col" style="margin-top:10px">
+          <div class="placeholder">Case #1 — Replace with campaign visual</div>
+          <div class="placeholder">Case #2 — Replace with campaign visual</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campaign System -->
+  <section id="campaigns" class="section">
+    <div class="container card fade-in">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <h3 class="subtitle">Sponsoring Content — Méthode & Orchestration</h3>
+        <span class="badge">Process</span>
+      </div>
+      <div class="grid-3" style="margin-top:12px">
+        <div>
+          <h4 class="subtitle">1) Strategy</h4>
+          <ul class="list">
+            <li>ICP & pain points, promesse prouvable.</li>
+            <li>Angles conformes à la ligne éditoriale.</li>
+            <li>Cadre légal et disclaimers transparents.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="subtitle">2) Production</h4>
+          <ul class="list">
+            <li>Interview guide, script, validation.</li>
+            <li>Design system — visuels & icono.</li>
+            <li>QA : fact-checking & cohérence.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="subtitle">3) Distribution</h4>
+          <ul class="list">
+            <li>Site, newsletter, LinkedIn natif.</li>
+            <li>Amplification organique KOL.</li>
+            <li>Tracking UTM & reporting.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="two-col" style="margin-top:14px">
+        <div class="placeholder">Media kit — Replace with PDF/link</div>
+        <div class="placeholder">Samples — Replace with links</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPIs -->
+  <section id="results" class="section">
+    <div class="container grid-3">
+      <div class="card fade-in">
+        <h4 class="subtitle">Editorial Impact</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>Tier-1</b><span class="muted">Interviews & features</span></div>
+          <div class="kpi"><b>+Reach</b><span class="muted">Newsletter & site</span></div>
+          <div class="kpi"><b>On-Time</b><span class="muted">Calendrier tenu</span></div>
+          <div class="kpi"><b>Quality</b><span class="muted">Fact-checked</span></div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h4 class="subtitle">Sponsored Outcomes</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>CTR↑</b><span class="muted">Carrousels LinkedIn</span></div>
+          <div class="kpi"><b>Time-on-page</b><span class="muted">Dossiers experts</span></div>
+          <div class="kpi"><b>Leads</b><span class="muted">Form & referral</span></div>
+          <div class="kpi"><b>Renewals</b><span class="muted">Campagnes reconduites</span></div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.1s">
+        <h4 class="subtitle">Governance & Ops</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>Playbooks</b><span class="muted">Brief→Sign-off</span></div>
+          <div class="kpi"><b>SLA</b><span class="muted">Réactivité & suivi</span></div>
+          <div class="kpi"><b>Alignment</b><span class="muted">Editorial × Brand</span></div>
+          <div class="kpi"><b>Compliance</b><span class="muted">Mentions & labels</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container grid-3">
+      <div class="quote fade-in">
+        <b>“Des contenus sponsorisés utiles, jamais publicitaires.”</b>
+        <p class="muted">— Directeur Marketing, intégrateur IT</p>
+      </div>
+      <div class="quote fade-in" style="animation-delay:.06s">
+        <b>“Exécution carrée, deadlines respectées, angles solides.”</b>
+        <p class="muted">— Rédacteur en chef</p>
+      </div>
+      <div class="quote fade-in" style="animation-delay:.1s">
+        <b>“Des interviews qui font avancer la conversation.”</b>
+        <p class="muted">— VP Public Affairs</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section class="section">
+    <div class="container card fade-in">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <h3 class="subtitle">Stack & Outils</h3>
+        <span class="badge">Ops</span>
+      </div>
+      <div class="logos" style="margin-top:12px">
+        <div class="logo">CMS</div>
+        <div class="logo">Google Docs</div>
+        <div class="logo">Analytics</div>
+        <div class="logo">UTM Builder</div>
+        <div class="logo">Canva / Figma</div>
+        <div class="logo">Social Scheduler</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="section">
+    <div class="container card fade-in" style="text-align:cente
